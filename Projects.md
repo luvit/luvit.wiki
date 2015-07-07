@@ -28,6 +28,7 @@
 * [Lico](https://github.com/james2doyle/Lico) - Flat-File Markdown blogging system based on Pico
 
 ### Dependency managers
+* [lit](https://github.com/luvit/lit) - For luvit version - ``>= 2.0.0``
 * [npm](https://npmjs.org) - For luvit versions - ``>= 0.8.2`` ([thoughts](https://github.com/virgo-agent-toolkit/luvit-pkg/issues/2))
 * [lum](https://github.com/radare/lum) - Luvit Module Manager 
 * [lui](https://github.com/dvv/luvit-lui) - Simple dependency installer
