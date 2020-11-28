@@ -10,3 +10,11 @@ This project moves as fast as *you* the community moves.  Some features required
 Also it would be great if people used Luvit as it to write some applications.  There is more than enough here to write real apps.  Let me know what works and what really needs to be done.
 
 Luvit is much faster and more efficient than NodeJS in many cases (especially initial ram overhead).  It has proper co-routines and a really nice FFI thanks to luajit.  Let's show what this project can uniquely accomplish!
+
+
+### Support / more resources
+
+- On Lua:
+  - [Lua mailing list](http://www.lua.org/lua-l.html) - for questions about the Lua language itself or specific Lua modules (most module authors hang out there!)
+  - [Lua documentation](http://www.lua.org/docs.html) - documentation on the Lua language, including the reference manual
+  - [Lua forum](https://luaforum.com) - a beginner friendly Lua community
